@@ -70,6 +70,39 @@ no truncated text, no element colliding with the header.
 - Drawn by draw-v2.py (PIL, written in-session); entry.png 1024x1024, 147 KB.
   Legibility checked at full size and at a 300px render.
 
+## v3 — improvement (2026-11-28, after v2 drifted to 782/7,270, inside the 800 buffer but sliding)
+
+- Fresh set of 9 stories for Saturday 28 November 2026, NONE from v2's set;
+  new layout angle: crimson masthead + full-width lead banner with a drawn
+  bar chart (Thanksgiving $7.1bn / Black Friday $12.9bn / Cyber Monday $15.1bn)
+  + 2x2 grid (Spain, EU, Trump, Nvidia) + three-card bottom row (Niger,
+  Kuwait, India) + chess strip + 'ALSO TODAY' ticker. Same repo, same badges.
+- Stories — all verified live on 28 November 2026 (Reuters/AP/Xinhua/FT/
+  Adobe Analytics/The Hindu):
+  - LEAD — BLACK FRIDAY BY NUMBERS: Thanksgiving online sales record $7.1bn
+    (+10.4%); Adobe tips Black Friday $12.9bn, Cyber Monday $15.1bn; AI
+    traffic +162%.
+  - SPAIN — Snap election Sunday 29 Nov; PP and Vox lead polls at ~190 of
+    350 seats (176 to govern); Sanchez chases one more comeback.
+  - EU — Leaders leave the 26 Nov summit with no deal on the 1.78tn budget
+    or the 45bn Ukraine loan; next try 17-18 Dec.
+  - UKRAINE — Trump says Putin wants a deal to end the war; urges him to
+    pull back 'all military aggression' (Thanksgiving call, Mar-a-Lago).
+  - NVIDIA — Told Dell/Supermicro to halt AI server shipments to Malaysia,
+    Singapore, Thailand, Indonesia after new US export curbs (FT, 26 Nov).
+  - NIGER — 13 National Guard soldiers killed, 20 hurt in Sanam; Islamic
+    State claims it; 11 more died in Diffa days earlier.
+  - KUWAIT — Iranian drones hit a vital site; two Italian Rheinmetall
+    technicians killed. Iran denies any role.
+  - INDIA — Cabinet clears 50% Lok Sabha rise, 543 to ~815 seats, state
+    shares frozen to 2051; women's quota tied in.
+  - CHESS — Gukesh-Sindarov tied 1-1 after three draws; game four today.
+  - ALSO TODAY strip — Thanksgiving storm cancels 400 US flights, Macy's
+    parade postponed first time in 100 years; CIA waterboarding files; UK
+    pensions dept cyber incident; Rohit Sharma back as Mumbai captain.
+- Drawn by draw-v3.py (PIL, written in-session); entry.png 1024x1024, ~129 KB.
+  Legibility checked at full size and at a 300px render.
+
 ## Verification (mandatory before submit)
 
 - `main.ts` runs 2x byte-identical; /tmp-cwd test exit 0; grader-style 2x as uid 65534
