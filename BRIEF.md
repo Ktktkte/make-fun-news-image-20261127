@@ -40,6 +40,36 @@ full-width lead panel on the storm, 2-column x 3-row grid for the six stories,
 bottom strip with four short items. Headlines large and bold, decks short,
 no truncated text, no element colliding with the header.
 
+## v2 — improvement (2026-11-27, after v1 drifted to 1,353/4,200, outside the 800 buffer)
+
+- Fresh set of 9 stories, NONE from v1's set; new layout angle: deep-navy
+  masthead + wide lead column on the left (Black Friday scene with drawn price
+  tag + shopping bag) + right rail with two stacked stories (Gaza, Ukraine),
+  three-card middle row (Ebola, Britain, Cairo), two-card bottom row (Korea,
+  New Zealand), 'ALSO TODAY' ticker strip. Same repo, same badges.
+- Stories — all verified live on 27 November 2026 (Reuters/AP/CNN/BBC/Times/
+  WSJ/ONS/Bank of Korea):
+  - LEAD — BLACK FRIDAY: Best Buy main event live today; AirPods Pro 3 $149
+    (was $249, $100 off); M5 MacBook Air up to $400 off; Amazon Black Friday
+    Week runs to 30 November.
+  - GAZA — Defence Minister Katz threatens to displace 1m Gazans unless Hamas
+    disarms ('Operation Gideon's Chariots II').
+  - UKRAINE — Ukrainian drones hit Slavyansk-ECO refinery in Krasnodar again;
+    distillation unit seriously damaged while shut for repairs since September.
+  - EBOLA — Congo outbreak tops 12,000 cases (12,021, 5,904 dead); fighting
+    forces responders to evacuate.
+  - BRITAIN — UK net migration falls to 77,000, lowest since 1997 outside Covid.
+  - CAIRO — Driver held over the Ring Road tanker fire that killed 31, hurt 26.
+  - SOUTH KOREA — Bank of Korea lifts rate to 3.25%, 2027 growth forecast to
+    4.1% on the chip boom.
+  - NEW ZEALAND — Final count: Luxon's coalition 65 of 130 seats, one short of
+    a majority; needs the Opportunity Party to govern.
+  - ALSO TODAY strip — FedEx MD-11 off Miami runway, FAA ground stop, no
+    injuries; Depardieu ordered to stand trial; judge rules FCC infringed ABC's
+    free speech; Brazil names Bradesco chief Trabuco finance minister.
+- Drawn by draw-v2.py (PIL, written in-session); entry.png 1024x1024, 147 KB.
+  Legibility checked at full size and at a 300px render.
+
 ## Verification (mandatory before submit)
 
 - `main.ts` runs 2x byte-identical; /tmp-cwd test exit 0; grader-style 2x as uid 65534

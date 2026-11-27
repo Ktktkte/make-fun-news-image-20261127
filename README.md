@@ -4,10 +4,12 @@
 [![rank](https://make.fun/badge/news-image-20261127/Ktktkte/make-fun-news-image-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 [![reward](https://make.fun/badge/news-image-20261127/Ktktkte/make-fun-news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 
-Sums up the world's news of Friday 27 November 2026 in one image: the Thanksgiving
-storm battering the East Coast, Zelenskyy's warning of a new Russian attack on
-Ukraine's power grid, the EU split over a €45bn loan, Vietnam's tariff race,
-Gaza, North Korea, the Gulf — nine stories, all verified live.
+Sums up the world's news of Friday 27 November 2026 in one image (v2): Black
+Friday's main event (AirPods Pro 3 at $149), Katz's threat to displace a million
+Gazans, Ukrainian drones hitting the Slavyansk refinery again, Congo's Ebola
+outbreak past 12,000 cases, UK migration at a 30-year low, the Cairo tanker
+fire arrest, Korea's rate hike, and New Zealand's one-seat-short coalition —
+nine stories, all verified live.
 
 ## Run it
 
